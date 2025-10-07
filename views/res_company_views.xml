@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+  <data>
+    <record id="res_company_form_view_inherit" model="ir.ui.view">
+        <field name="name">res.company.form.view.inherit</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <page name="general_info" position="after">
+                <page string="Conexión" name="connection">
+                    <group>
+                        <group>
+                            <field name="link"/>
+                            <field name="db"/>
+                        </group>
+                        <group>
+                            <field name="username"/>
+                            <field name="password" password="True"/>
+                        </group>
+                        <button name="test_connection" string="Probar Conexión" type="object" class="btn-primary"/>
+                        <!-- <button name="sync_odoo_data" string="Sincronizar Datos" type="object" class="btn-secondary"/> -->
+                    </group>
+                </page>
+            </page>
+        </field>
+    </record>
+  </data>
+</odoo>

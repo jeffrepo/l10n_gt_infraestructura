@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <record id="account_payment_tree_view_inherit" model="ir.ui.view">
+            <field name="name">account.payment.tree.view.inherit</field>
+            <field name="model">account.payment</field>
+            <field name="inherit_id" ref="account.view_account_supplier_payment_tree"/>
+            <field name="arch" type="xml">
+                <field name="state" position="after">
+                    <field name="old_name" optional="hidden"/>
+                    <field name="old_id" optional="hidden"/>
+                </field>
+            </field>
+        </record>
+    </data>
+</odoo>
